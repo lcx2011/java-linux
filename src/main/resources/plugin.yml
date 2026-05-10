@@ -1,0 +1,17 @@
+name: PluginExec
+version: '${project.version}'
+main: com.example.pluginexec.PluginExec
+api-version: '1.20'
+authors: [yourname]
+description: 在服务器上执行 Linux 命令
+
+commands:
+  exec:
+    description: 执行 Linux 命令
+    usage: /exec <command>
+    permission: pluginexec.exec
+
+permissions:
+  pluginexec.exec:
+    description: 允许使用 /exec 指令
+    default: op
